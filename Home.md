@@ -5,8 +5,8 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter first name, last name, email address, preferred password, confirm password and mobile phone number on a clearly laid out form.
+  * When I'm on the sign up modal form:
+    * I would like to be able to enter first name, email address, and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -16,9 +16,9 @@
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
+  * When I'm on the log in modal form:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the log-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -26,8 +26,8 @@
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the sign up and log in modal form to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on either the sign up or log in modal forms:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -38,38 +38,32 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Greatest Buy
+## Itzy
 
-### Create FauxTweets
+### Add to cart
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in _or_ logged out user, I want to be able to buy products.
+  * When I'm on the `/listing/:productId/` page:
+    * I can see product detail with images and videos.
+    * I can read reviews from others
+    * I can add to cart.
+      * I can add a note to seller
+      * So that I can buy products on cart page.
+      * In case I'm a logged in user, I can see my cart on other computers if I log in.
 
-### Viewing FauxTweets
+### Updating in cart items
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to modify product quantity in Cart
+  * When I'm on the `/cart` page:
+    * I can see products with quantity
+    * I can modify quantity
+    * In case I'm a logged in user, I can do all the things above on other computers if I log in.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
 
-### Updating FauxTweets
+### Deleting in cart items
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
-
-### Deleting FauxTweets
-
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
-
+* As a logged in _or_ logged out user, I want to be able to modify product quantity in Cart
+  * When I'm on the `/cart` page:
+    * I can remove items
+    * I can save for later
+    * In case I'm a logged in user, I can do all the things above on other computers if I log in.
