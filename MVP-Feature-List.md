@@ -36,11 +36,11 @@
 
 # Bonus Features
 
-## 7. AWS Implementation
+## 6. AWS Implementation
 
 * Logged in users can upload profile image
 * Sellers can upload images and video
 
-## 8. Search
+## 7. Search
 
 * Users can search for products
